@@ -1,0 +1,4 @@
+# Queue artifacts are generated locally / in CI jobs; keep directory, ignore dumps.
+*
+!.gitignore
+!.gitkeep

@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://humanatlas.org/schema/knowledge.schema.json",
+  "title": "HumanAtlasKnowledgePackage",
+  "description": "Canonical schema for Human Atlas knowledge entities, claims, and sources.",
+  "type": "object",
+  "required": ["schema_version", "package_version", "entities", "claims", "sources"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "package_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "entities": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "biological_processes",
+        "compounds",
+        "foods",
+        "supplements",
+        "lifestyle_interventions",
+        "goals",
+        "conditions"
+      ],
+      "properties": {
+        "biological_processes": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "compounds": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "foods": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "supplements": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "lifestyle_interventions": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "goals": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entity" }
+        },
+        "conditions": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entity" }
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/evidenceClaim" }
+    },
+    "sources": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/source" }
+    }
+  },
+  "$defs": {
+    "entityId": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "entityType": {
+      "type": "string",
+      "enum": [
+        "biological_process",
+        "compound",
+        "food",
+        "supplement",
+        "lifestyle_intervention",
+        "goal",
+        "condition"
+      ]
+    },
+    "evidenceGrade": {
+      "type": "string",
+      "enum": [
+        "systematic_review",
+        "guideline",
+        "rct_large",
+        "rct_small",
+        "observational",
+        "mechanistic",
+        "insufficient"
+      ]
+    },
+    "claimStatus": {
+      "type": "string",
+      "enum": ["accepted", "emerging", "contested", "withdrawn"]
+    },
+    "relationType": {
+      "type": "string",
+      "enum": [
+        "supports",
+        "may_support",
+        "associated_with",
+        "insufficient_evidence_for",
+        "modulates",
+        "risk_for",
+        "contraindicated_with"
+      ]
+    },
+    "entity": {
+      "type": "object",
+      "required": ["id", "type", "name", "summary"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/entityId" },
+        "type": { "$ref": "#/$defs/entityType" },
+        "name": { "type": "string", "minLength": 1 },
+        "aliases": {
+          "type": "array",
+          "items": { "type": "string" },
+          "uniqueItems": true
+        },
+        "summary": { "type": "string", "minLength": 1 },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "uniqueItems": true
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["id", "title", "year", "source_type"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^src_[a-z0-9_]+$"
+        },
+        "title": { "type": "string", "minLength": 1 },
+        "authors": {
+          "type": "string"
+        },
+        "year": { "type": "integer", "minimum": 1900, "maximum": 2100 },
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "systematic_review",
+            "meta_analysis",
+            "guideline",
+            "rct",
+            "observational",
+            "narrative_review",
+            "mechanistic",
+            "other"
+          ]
+        },
+        "pmid": { "type": "string", "pattern": "^[0-9]+$" },
+        "doi": { "type": "string", "minLength": 3 },
+        "pmcid": { "type": "string" },
+        "openalex_id": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "notes": { "type": "string" }
+      },
+      "anyOf": [
+        { "required": ["pmid"] },
+        { "required": ["doi"] }
+      ]
+    },
+    "evidenceClaim": {
+      "type": "object",
+      "required": [
+        "id",
+        "statement",
+        "subject_id",
+        "object_id",
+        "relation",
+        "evidence_grade",
+        "status",
+        "source_ids",
+        "last_reviewed_at",
+        "reviewed_by"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^claim_[a-z0-9_]+$"
+        },
+        "statement": { "type": "string", "minLength": 1 },
+        "subject_id": { "$ref": "#/$defs/entityId" },
+        "object_id": { "$ref": "#/$defs/entityId" },
+        "relation": { "$ref": "#/$defs/relationType" },
+        "evidence_grade": { "$ref": "#/$defs/evidenceGrade" },
+        "status": { "$ref": "#/$defs/claimStatus" },
+        "population": { "type": "string" },
+        "context": { "type": "string" },
+        "dose": { "type": "string" },
+        "timing": { "type": "string" },
+        "cofactors": { "type": "string" },
+        "contraindications": { "type": "string" },
+        "interactions": { "type": "string" },
+        "source_ids": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^src_[a-z0-9_]+$" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "last_reviewed_at": { "type": "string", "format": "date" },
+        "reviewed_by": { "type": "string", "minLength": 1 },
+        "withdrawal_reason": { "type": "string" }
+      }
+    }
+  }
+}

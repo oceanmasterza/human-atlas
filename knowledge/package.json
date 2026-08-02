@@ -1,0 +1,2177 @@
+{
+  "schema_version": "1.0.0",
+  "package_version": "0.1.0",
+  "updated_at": "2026-08-02",
+  "entities": {
+    "biological_processes": [
+      {
+        "id": "chronic_inflammation",
+        "type": "biological_process",
+        "name": "Chronic inflammation",
+        "summary": "Sustained low-grade inflammatory signaling linked to cardiometabolic and neurodegenerative risk.",
+        "tags": [
+          "inflammation"
+        ]
+      },
+      {
+        "id": "oxidative_stress",
+        "type": "biological_process",
+        "name": "Oxidative stress",
+        "summary": "Imbalance between reactive oxygen species and antioxidant defenses.",
+        "tags": [
+          "redox"
+        ]
+      },
+      {
+        "id": "mitochondrial_function",
+        "type": "biological_process",
+        "name": "Mitochondrial function",
+        "summary": "Cellular energy production and mitochondrial quality control.",
+        "aliases": [
+          "mitochondria"
+        ],
+        "tags": [
+          "energy"
+        ]
+      },
+      {
+        "id": "bdnf_signaling",
+        "type": "biological_process",
+        "name": "BDNF signaling",
+        "summary": "Brain-derived neurotrophic factor pathways supporting synaptic plasticity and learning.",
+        "aliases": [
+          "BDNF"
+        ],
+        "tags": [
+          "brain"
+        ]
+      },
+      {
+        "id": "myelin_integrity",
+        "type": "biological_process",
+        "name": "Myelin integrity",
+        "summary": "Maintenance of myelin sheaths that enable efficient neural conduction.",
+        "tags": [
+          "brain"
+        ]
+      },
+      {
+        "id": "cerebral_blood_flow",
+        "type": "biological_process",
+        "name": "Cerebral blood flow",
+        "summary": "Delivery of oxygen and nutrients to brain tissue via cerebral vasculature.",
+        "tags": [
+          "brain",
+          "vascular"
+        ]
+      },
+      {
+        "id": "synaptic_plasticity",
+        "type": "biological_process",
+        "name": "Synaptic plasticity",
+        "summary": "Activity-dependent strengthening or weakening of synapses.",
+        "tags": [
+          "brain"
+        ]
+      },
+      {
+        "id": "insulin_sensitivity",
+        "type": "biological_process",
+        "name": "Insulin sensitivity",
+        "summary": "Tissue responsiveness to insulin and regulation of glucose uptake.",
+        "aliases": [
+          "insulin resistance"
+        ],
+        "tags": [
+          "metabolic"
+        ]
+      },
+      {
+        "id": "glymphatic_clearance",
+        "type": "biological_process",
+        "name": "Glymphatic clearance",
+        "summary": "Sleep-associated clearance of metabolic waste from the brain.",
+        "tags": [
+          "sleep",
+          "brain"
+        ]
+      },
+      {
+        "id": "sleep_architecture",
+        "type": "biological_process",
+        "name": "Sleep architecture",
+        "summary": "Structure of sleep stages including slow-wave and REM sleep.",
+        "tags": [
+          "sleep"
+        ]
+      },
+      {
+        "id": "circadian_rhythm",
+        "type": "biological_process",
+        "name": "Circadian rhythm",
+        "summary": "Endogenous ~24h biological timing system entrained by light and behavior.",
+        "tags": [
+          "sleep"
+        ]
+      },
+      {
+        "id": "gut_brain_axis",
+        "type": "biological_process",
+        "name": "Gut–brain axis",
+        "summary": "Bidirectional communication between gut microbiota, enteric systems, and the brain.",
+        "tags": [
+          "gut",
+          "brain"
+        ]
+      },
+      {
+        "id": "microbiome_diversity",
+        "type": "biological_process",
+        "name": "Microbiome diversity",
+        "summary": "Diversity and composition of the gut microbial community.",
+        "tags": [
+          "gut"
+        ]
+      },
+      {
+        "id": "nitric_oxide_pathway",
+        "type": "biological_process",
+        "name": "Nitric oxide pathway",
+        "summary": "NO-mediated vasodilation and blood-flow regulation.",
+        "aliases": [
+          "NO"
+        ],
+        "tags": [
+          "vascular"
+        ]
+      },
+      {
+        "id": "neurotransmitter_balance",
+        "type": "biological_process",
+        "name": "Neurotransmitter balance",
+        "summary": "Synthesis and signaling of major neurotransmitters relevant to mood and cognition.",
+        "tags": [
+          "brain",
+          "mood"
+        ]
+      },
+      {
+        "id": "hormonal_regulation",
+        "type": "biological_process",
+        "name": "Hormonal regulation",
+        "summary": "Endocrine signaling including sex hormones, cortisol, thyroid, and metabolic hormones.",
+        "tags": [
+          "endocrine"
+        ]
+      },
+      {
+        "id": "autophagy",
+        "type": "biological_process",
+        "name": "Autophagy",
+        "summary": "Cellular recycling of damaged proteins and organelles.",
+        "tags": [
+          "longevity"
+        ]
+      },
+      {
+        "id": "muscle_protein_synthesis",
+        "type": "biological_process",
+        "name": "Muscle protein synthesis",
+        "summary": "Anabolic process building and maintaining skeletal muscle.",
+        "aliases": [
+          "MPS"
+        ],
+        "tags": [
+          "muscle"
+        ]
+      },
+      {
+        "id": "lipid_metabolism",
+        "type": "biological_process",
+        "name": "Lipid metabolism",
+        "summary": "Handling of cholesterol, triglycerides, and lipoproteins.",
+        "tags": [
+          "heart",
+          "metabolic"
+        ]
+      },
+      {
+        "id": "blood_pressure_regulation",
+        "type": "biological_process",
+        "name": "Blood pressure regulation",
+        "summary": "Systems controlling arterial blood pressure.",
+        "tags": [
+          "heart",
+          "vascular"
+        ]
+      }
+    ],
+    "compounds": [
+      {
+        "id": "epa_dha",
+        "type": "compound",
+        "name": "EPA and DHA (omega-3)",
+        "summary": "Long-chain omega-3 fatty acids eicosapentaenoic and docosahexaenoic acid.",
+        "aliases": [
+          "omega-3",
+          "n-3 PUFA"
+        ],
+        "tags": [
+          "lipid"
+        ]
+      },
+      {
+        "id": "creatine",
+        "type": "compound",
+        "name": "Creatine",
+        "summary": "Compound that supports phosphocreatine energy buffering in muscle and brain.",
+        "tags": [
+          "energy"
+        ]
+      },
+      {
+        "id": "magnesium",
+        "type": "compound",
+        "name": "Magnesium",
+        "summary": "Essential mineral involved in hundreds of enzymatic reactions including neuromuscular function.",
+        "tags": [
+          "mineral"
+        ]
+      },
+      {
+        "id": "vitamin_d",
+        "type": "compound",
+        "name": "Vitamin D",
+        "summary": "Fat-soluble vitamin/hormone precursor important for bone, immune, and muscle function.",
+        "aliases": [
+          "cholecalciferol",
+          "D3"
+        ],
+        "tags": [
+          "vitamin"
+        ]
+      },
+      {
+        "id": "vitamin_k2",
+        "type": "compound",
+        "name": "Vitamin K2",
+        "summary": "Menaquinones involved in activation of vitamin K-dependent proteins.",
+        "aliases": [
+          "menaquinone"
+        ],
+        "tags": [
+          "vitamin"
+        ]
+      },
+      {
+        "id": "choline",
+        "type": "compound",
+        "name": "Choline",
+        "summary": "Essential nutrient for acetylcholine synthesis and phosphatidylcholine membranes.",
+        "tags": [
+          "nutrient"
+        ]
+      },
+      {
+        "id": "vitamin_b12",
+        "type": "compound",
+        "name": "Vitamin B12",
+        "summary": "Cobalamin required for methylation and myelin-related pathways.",
+        "aliases": [
+          "cobalamin"
+        ],
+        "tags": [
+          "vitamin"
+        ]
+      },
+      {
+        "id": "folate",
+        "type": "compound",
+        "name": "Folate",
+        "summary": "B-vitamin required for one-carbon metabolism and nucleotide synthesis.",
+        "aliases": [
+          "vitamin B9"
+        ],
+        "tags": [
+          "vitamin"
+        ]
+      },
+      {
+        "id": "curcumin",
+        "type": "compound",
+        "name": "Curcumin",
+        "summary": "Primary curcuminoid from turmeric studied for inflammatory pathways.",
+        "tags": [
+          "polyphenol"
+        ]
+      },
+      {
+        "id": "piperine",
+        "type": "compound",
+        "name": "Piperine",
+        "summary": "Alkaloid from black pepper that can increase curcumin bioavailability.",
+        "tags": [
+          "alkaloid"
+        ]
+      },
+      {
+        "id": "polyphenols",
+        "type": "compound",
+        "name": "Dietary polyphenols",
+        "summary": "Plant phenolic compounds including anthocyanins and flavonoids.",
+        "tags": [
+          "polyphenol"
+        ]
+      },
+      {
+        "id": "nitrate",
+        "type": "compound",
+        "name": "Dietary nitrate",
+        "summary": "Inorganic nitrate from vegetables convertible to nitrite/NO.",
+        "tags": [
+          "vascular"
+        ]
+      },
+      {
+        "id": "coq10",
+        "type": "compound",
+        "name": "Coenzyme Q10",
+        "summary": "Mitochondrial electron-transport cofactor and antioxidant.",
+        "aliases": [
+          "ubiquinone"
+        ],
+        "tags": [
+          "mitochondria"
+        ]
+      },
+      {
+        "id": "nac",
+        "type": "compound",
+        "name": "N-acetylcysteine",
+        "summary": "Cysteine donor supporting glutathione synthesis.",
+        "aliases": [
+          "NAC"
+        ],
+        "tags": [
+          "redox"
+        ]
+      },
+      {
+        "id": "glycine",
+        "type": "compound",
+        "name": "Glycine",
+        "summary": "Amino acid involved in collagen, glutathione, and inhibitory neurotransmission.",
+        "tags": [
+          "amino_acid"
+        ]
+      },
+      {
+        "id": "taurine",
+        "type": "compound",
+        "name": "Taurine",
+        "summary": "Sulfur-containing amino acid involved in bile acids and cellular osmoregulation.",
+        "tags": [
+          "amino_acid"
+        ]
+      },
+      {
+        "id": "alpha_gpc",
+        "type": "compound",
+        "name": "Alpha-GPC",
+        "summary": "Cholinergic precursor supplement (L-alpha-glycerylphosphorylcholine).",
+        "tags": [
+          "choline"
+        ]
+      },
+      {
+        "id": "citicoline",
+        "type": "compound",
+        "name": "Citicoline",
+        "summary": "CDP-choline precursor used in neuronal membrane and acetylcholine pathways.",
+        "aliases": [
+          "CDP-choline"
+        ],
+        "tags": [
+          "choline"
+        ]
+      },
+      {
+        "id": "berberine",
+        "type": "compound",
+        "name": "Berberine",
+        "summary": "Plant alkaloid studied for glycemic and lipid effects; notable drug interactions.",
+        "tags": [
+          "alkaloid"
+        ]
+      },
+      {
+        "id": "resveratrol",
+        "type": "compound",
+        "name": "Resveratrol",
+        "summary": "Stilbene polyphenol with extensive mechanistic literature and limited conclusive human outcome data for many marketed claims.",
+        "tags": [
+          "polyphenol"
+        ]
+      },
+      {
+        "id": "iron",
+        "type": "compound",
+        "name": "Iron",
+        "summary": "Essential mineral for oxygen transport and mitochondrial enzymes.",
+        "tags": [
+          "mineral"
+        ]
+      },
+      {
+        "id": "zinc",
+        "type": "compound",
+        "name": "Zinc",
+        "summary": "Essential mineral for immune function and enzymatic catalysis.",
+        "tags": [
+          "mineral"
+        ]
+      },
+      {
+        "id": "caffeine",
+        "type": "compound",
+        "name": "Caffeine",
+        "summary": "Adenosine-receptor antagonist found in coffee and tea.",
+        "tags": [
+          "stimulant"
+        ]
+      },
+      {
+        "id": "l_theanine",
+        "type": "compound",
+        "name": "L-theanine",
+        "summary": "Amino acid in tea associated with attentional and relaxation effects in some trials.",
+        "tags": [
+          "amino_acid"
+        ]
+      },
+      {
+        "id": "protein",
+        "type": "compound",
+        "name": "Dietary protein",
+        "summary": "Amino acid-providing macronutrient supporting MPS and satiety.",
+        "tags": [
+          "macronutrient"
+        ]
+      },
+      {
+        "id": "fiber",
+        "type": "compound",
+        "name": "Dietary fiber",
+        "summary": "Non-digestible carbohydrates supporting gut function and cardiometabolic markers.",
+        "tags": [
+          "gut"
+        ]
+      },
+      {
+        "id": "vitamin_c",
+        "type": "compound",
+        "name": "Vitamin C",
+        "summary": "Ascorbic acid; antioxidant and cofactor that enhances non-heme iron absorption.",
+        "aliases": [
+          "ascorbic acid"
+        ],
+        "tags": [
+          "vitamin"
+        ]
+      }
+    ],
+    "foods": [
+      {
+        "id": "fatty_fish",
+        "type": "food",
+        "name": "Fatty fish",
+        "summary": "Salmon, sardines, mackerel and similar EPA/DHA-rich fish.",
+        "tags": [
+          "seafood"
+        ]
+      },
+      {
+        "id": "extra_virgin_olive_oil",
+        "type": "food",
+        "name": "Extra virgin olive oil",
+        "summary": "Minimally processed olive oil central to Mediterranean dietary patterns.",
+        "aliases": [
+          "EVOO"
+        ],
+        "tags": [
+          "fat"
+        ]
+      },
+      {
+        "id": "blueberries",
+        "type": "food",
+        "name": "Blueberries",
+        "summary": "Anthocyanin-rich berries studied in cognitive and vascular research.",
+        "tags": [
+          "berry"
+        ]
+      },
+      {
+        "id": "leafy_greens",
+        "type": "food",
+        "name": "Leafy greens",
+        "summary": "Spinach, rocket/arugula and similar nitrate- and nutrient-dense greens.",
+        "tags": [
+          "vegetable"
+        ]
+      },
+      {
+        "id": "beetroot",
+        "type": "food",
+        "name": "Beetroot",
+        "summary": "Root vegetable high in dietary nitrate.",
+        "aliases": [
+          "beet"
+        ],
+        "tags": [
+          "vegetable"
+        ]
+      },
+      {
+        "id": "walnuts",
+        "type": "food",
+        "name": "Walnuts",
+        "summary": "Tree nuts providing ALA and polyphenols.",
+        "tags": [
+          "nut"
+        ]
+      },
+      {
+        "id": "eggs",
+        "type": "food",
+        "name": "Eggs",
+        "summary": "Common choline-rich whole food.",
+        "tags": [
+          "protein"
+        ]
+      },
+      {
+        "id": "fermented_foods",
+        "type": "food",
+        "name": "Fermented foods",
+        "summary": "Yogurt, kefir, kimchi, sauerkraut and similar living-culture foods.",
+        "tags": [
+          "gut"
+        ]
+      },
+      {
+        "id": "legumes",
+        "type": "food",
+        "name": "Legumes",
+        "summary": "Beans, lentils, chickpeas providing fiber and plant protein.",
+        "tags": [
+          "plant_protein"
+        ]
+      },
+      {
+        "id": "berries_mixed",
+        "type": "food",
+        "name": "Mixed berries",
+        "summary": "Blueberries, strawberries, blackberries and related polyphenol-rich fruits.",
+        "tags": [
+          "berry"
+        ]
+      },
+      {
+        "id": "turmeric_food",
+        "type": "food",
+        "name": "Turmeric",
+        "summary": "Culinary spice containing curcuminoids.",
+        "tags": [
+          "spice"
+        ]
+      },
+      {
+        "id": "garlic",
+        "type": "food",
+        "name": "Garlic",
+        "summary": "Allium vegetable studied for cardiometabolic markers.",
+        "tags": [
+          "vegetable"
+        ]
+      },
+      {
+        "id": "pomegranate",
+        "type": "food",
+        "name": "Pomegranate",
+        "summary": "Polyphenol-rich fruit sometimes studied for vascular outcomes.",
+        "tags": [
+          "fruit"
+        ]
+      },
+      {
+        "id": "avocado",
+        "type": "food",
+        "name": "Avocado",
+        "summary": "Monounsaturated-fat-rich fruit used in cardiometabolic dietary patterns.",
+        "tags": [
+          "fruit"
+        ]
+      },
+      {
+        "id": "green_tea_matcha",
+        "type": "food",
+        "name": "Green tea / matcha",
+        "summary": "Camellia sinensis preparations providing catechins, caffeine, and L-theanine.",
+        "tags": [
+          "tea"
+        ]
+      },
+      {
+        "id": "whole_grains",
+        "type": "food",
+        "name": "Whole grains",
+        "summary": "Intact or reconstituted cereal grains retaining bran and germ.",
+        "tags": [
+          "carb"
+        ]
+      },
+      {
+        "id": "mediterranean_pattern",
+        "type": "food",
+        "name": "Mediterranean dietary pattern",
+        "summary": "Pattern emphasizing EVOO, plants, fish, legumes, and limited ultra-processed foods.",
+        "tags": [
+          "pattern"
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "id": "supp_omega3",
+        "type": "supplement",
+        "name": "Omega-3 (EPA/DHA) supplement",
+        "summary": "Fish oil or algae oil providing EPA and/or DHA.",
+        "tags": [
+          "lipid"
+        ]
+      },
+      {
+        "id": "supp_creatine_monohydrate",
+        "type": "supplement",
+        "name": "Creatine monohydrate",
+        "summary": "Most studied creatine form for muscle and emerging cognitive research.",
+        "tags": [
+          "performance"
+        ]
+      },
+      {
+        "id": "supp_magnesium_glycinate",
+        "type": "supplement",
+        "name": "Magnesium glycinate",
+        "summary": "Chelated magnesium form often used for tolerability.",
+        "tags": [
+          "mineral"
+        ]
+      },
+      {
+        "id": "supp_vitamin_d3",
+        "type": "supplement",
+        "name": "Vitamin D3",
+        "summary": "Cholecalciferol supplementation used to correct deficiency.",
+        "tags": [
+          "vitamin"
+        ]
+      },
+      {
+        "id": "supp_vitamin_d3_k2",
+        "type": "supplement",
+        "name": "Vitamin D3 + K2",
+        "summary": "Combined D3 with menaquinone; K2 role is adjunctive and context-dependent.",
+        "tags": [
+          "vitamin"
+        ]
+      },
+      {
+        "id": "supp_b_complex",
+        "type": "supplement",
+        "name": "B-complex vitamins",
+        "summary": "Combined B-vitamin supplement; usefulness depends on diet and deficiency risk.",
+        "tags": [
+          "vitamin"
+        ]
+      },
+      {
+        "id": "supp_glycine",
+        "type": "supplement",
+        "name": "Glycine supplement",
+        "summary": "Supplemental glycine studied for sleep quality in limited trials.",
+        "tags": [
+          "sleep"
+        ]
+      },
+      {
+        "id": "supp_nac",
+        "type": "supplement",
+        "name": "NAC supplement",
+        "summary": "N-acetylcysteine used in clinical and research contexts.",
+        "tags": [
+          "redox"
+        ]
+      },
+      {
+        "id": "supp_coq10",
+        "type": "supplement",
+        "name": "CoQ10 supplement",
+        "summary": "Ubiquinone/ubiquinol supplementation.",
+        "tags": [
+          "mitochondria"
+        ]
+      },
+      {
+        "id": "supp_curcumin",
+        "type": "supplement",
+        "name": "Curcumin supplement",
+        "summary": "Formulated curcuminoids; bioavailability varies widely by product.",
+        "tags": [
+          "polyphenol"
+        ]
+      },
+      {
+        "id": "supp_lions_mane",
+        "type": "supplement",
+        "name": "Lion's mane (Hericium erinaceus)",
+        "summary": "Medicinal mushroom with preliminary human cognitive data.",
+        "tags": [
+          "mushroom"
+        ]
+      },
+      {
+        "id": "supp_bacopa",
+        "type": "supplement",
+        "name": "Bacopa monnieri (Brahmi)",
+        "summary": "Herb with some evidence for memory in healthy adults.",
+        "aliases": [
+          "Brahmi"
+        ],
+        "tags": [
+          "herb"
+        ]
+      },
+      {
+        "id": "supp_ashwagandha",
+        "type": "supplement",
+        "name": "Ashwagandha",
+        "summary": "Withania somnifera studied for stress and sleep-related outcomes.",
+        "tags": [
+          "herb"
+        ]
+      },
+      {
+        "id": "supp_rhodiola",
+        "type": "supplement",
+        "name": "Rhodiola rosea",
+        "summary": "Adaptogen studied for fatigue and stress in mixed-quality trials.",
+        "tags": [
+          "herb"
+        ]
+      },
+      {
+        "id": "supp_berberine",
+        "type": "supplement",
+        "name": "Berberine supplement",
+        "summary": "Alkaloid supplement with glycemic research and important interaction warnings.",
+        "tags": [
+          "metabolic"
+        ]
+      },
+      {
+        "id": "supp_citicoline",
+        "type": "supplement",
+        "name": "Citicoline supplement",
+        "summary": "CDP-choline supplement used in cognitive research.",
+        "tags": [
+          "brain"
+        ]
+      },
+      {
+        "id": "supp_alpha_gpc",
+        "type": "supplement",
+        "name": "Alpha-GPC supplement",
+        "summary": "Choline donor supplement.",
+        "tags": [
+          "brain"
+        ]
+      },
+      {
+        "id": "supp_protein_powder",
+        "type": "supplement",
+        "name": "Protein powder",
+        "summary": "Whey, casein, or plant protein isolates/concentrates.",
+        "tags": [
+          "muscle"
+        ]
+      }
+    ],
+    "lifestyle_interventions": [
+      {
+        "id": "aerobic_exercise",
+        "type": "lifestyle_intervention",
+        "name": "Aerobic exercise",
+        "summary": "Sustained rhythmic activity (walking, running, cycling) improving cardiorespiratory fitness.",
+        "tags": [
+          "exercise"
+        ]
+      },
+      {
+        "id": "hiit",
+        "type": "lifestyle_intervention",
+        "name": "High-intensity interval training (HIIT)",
+        "summary": "Alternating high-intensity efforts with recovery intervals.",
+        "tags": [
+          "exercise"
+        ]
+      },
+      {
+        "id": "resistance_training",
+        "type": "lifestyle_intervention",
+        "name": "Resistance training",
+        "summary": "Progressive loading to increase strength and muscle mass.",
+        "tags": [
+          "exercise",
+          "muscle"
+        ]
+      },
+      {
+        "id": "sleep_hygiene",
+        "type": "lifestyle_intervention",
+        "name": "Sleep hygiene & schedule regularity",
+        "summary": "Behavioral practices supporting sufficient, regular, high-quality sleep.",
+        "tags": [
+          "sleep"
+        ]
+      },
+      {
+        "id": "time_restricted_eating",
+        "type": "lifestyle_intervention",
+        "name": "Time-restricted eating / intermittent fasting",
+        "summary": "Limiting eating window; effects depend on calorie quality and population.",
+        "aliases": [
+          "TRE",
+          "IF"
+        ],
+        "tags": [
+          "metabolic"
+        ]
+      },
+      {
+        "id": "cold_exposure",
+        "type": "lifestyle_intervention",
+        "name": "Cold exposure",
+        "summary": "Deliberate cold water or air exposure; evidence for many marketed benefits remains mixed.",
+        "tags": [
+          "hormetic"
+        ]
+      },
+      {
+        "id": "meditation",
+        "type": "lifestyle_intervention",
+        "name": "Meditation / mindfulness",
+        "summary": "Attentional training practices studied for stress and some mental-health outcomes.",
+        "tags": [
+          "stress"
+        ]
+      },
+      {
+        "id": "daylight_exposure",
+        "type": "lifestyle_intervention",
+        "name": "Morning daylight exposure",
+        "summary": "Timed outdoor light to support circadian entrainment.",
+        "tags": [
+          "circadian"
+        ]
+      },
+      {
+        "id": "nature_exposure",
+        "type": "lifestyle_intervention",
+        "name": "Nature exposure",
+        "summary": "Time in natural environments associated with stress and affect benefits in observational and experimental work.",
+        "tags": [
+          "stress"
+        ]
+      },
+      {
+        "id": "social_connection",
+        "type": "lifestyle_intervention",
+        "name": "Social connection",
+        "summary": "Supportive social relationships linked to longevity and mental health in population studies.",
+        "tags": [
+          "longevity"
+        ]
+      },
+      {
+        "id": "learning_novelty",
+        "type": "lifestyle_intervention",
+        "name": "Cognitive novelty / skill learning",
+        "summary": "Learning new skills as a form of cognitive engagement.",
+        "tags": [
+          "brain"
+        ]
+      },
+      {
+        "id": "breathing_exercises",
+        "type": "lifestyle_intervention",
+        "name": "Breathing exercises",
+        "summary": "Structured breathing practices used for acute stress and autonomic modulation.",
+        "tags": [
+          "stress"
+        ]
+      },
+      {
+        "id": "alcohol_reduction",
+        "type": "lifestyle_intervention",
+        "name": "Alcohol reduction",
+        "summary": "Reducing or eliminating alcohol intake for sleep, cancer risk, and cardiometabolic health.",
+        "tags": [
+          "lifestyle"
+        ]
+      },
+      {
+        "id": "smoking_cessation",
+        "type": "lifestyle_intervention",
+        "name": "Smoking cessation",
+        "summary": "Stopping tobacco use; among the highest-impact health interventions.",
+        "tags": [
+          "lifestyle"
+        ]
+      },
+      {
+        "id": "ultra_processed_reduction",
+        "type": "lifestyle_intervention",
+        "name": "Reduce ultra-processed foods",
+        "summary": "Dietary pattern shift away from industrial ultra-processed products.",
+        "tags": [
+          "nutrition"
+        ]
+      }
+    ],
+    "goals": [
+      {
+        "id": "goal_brain",
+        "type": "goal",
+        "name": "Improve brain function",
+        "summary": "Support cognition, memory, attention, and long-term brain health.",
+        "tags": [
+          "brain"
+        ]
+      },
+      {
+        "id": "goal_heart",
+        "type": "goal",
+        "name": "Support heart health",
+        "summary": "Support blood pressure, lipids, and vascular function.",
+        "tags": [
+          "heart"
+        ]
+      },
+      {
+        "id": "goal_sleep",
+        "type": "goal",
+        "name": "Improve sleep",
+        "summary": "Improve sleep duration, regularity, and perceived sleep quality.",
+        "tags": [
+          "sleep"
+        ]
+      },
+      {
+        "id": "goal_longevity",
+        "type": "goal",
+        "name": "Support healthy longevity",
+        "summary": "Reduce modifiable risk and support function across aging.",
+        "tags": [
+          "longevity"
+        ]
+      },
+      {
+        "id": "goal_inflammation",
+        "type": "goal",
+        "name": "Reduce chronic inflammation",
+        "summary": "Support lifestyle patterns associated with lower inflammatory burden.",
+        "tags": [
+          "inflammation"
+        ]
+      },
+      {
+        "id": "goal_gut",
+        "type": "goal",
+        "name": "Support gut health",
+        "summary": "Support microbiome-friendly diet and gut comfort within medical care.",
+        "tags": [
+          "gut"
+        ]
+      },
+      {
+        "id": "goal_energy",
+        "type": "goal",
+        "name": "Improve energy",
+        "summary": "Address common contributors to fatigue via sleep, iron status education, fitness, and mitochondria-supportive habits.",
+        "tags": [
+          "energy"
+        ]
+      },
+      {
+        "id": "goal_muscle",
+        "type": "goal",
+        "name": "Build and maintain muscle",
+        "summary": "Support hypertrophy, strength, and sarcopenia prevention.",
+        "tags": [
+          "muscle"
+        ]
+      },
+      {
+        "id": "goal_insulin",
+        "type": "goal",
+        "name": "Improve insulin sensitivity",
+        "summary": "Support glycemic control through movement, diet quality, sleep, and weight management when appropriate.",
+        "tags": [
+          "metabolic"
+        ]
+      },
+      {
+        "id": "goal_recovery",
+        "type": "goal",
+        "name": "Improve recovery",
+        "summary": "Support recuperation between training sessions via sleep, protein, and load management.",
+        "tags": [
+          "recovery"
+        ]
+      }
+    ],
+    "conditions": [
+      {
+        "id": "cond_hypertension_education",
+        "type": "condition",
+        "name": "High blood pressure (educational)",
+        "summary": "Educational lifestyle context for hypertension; not a treatment protocol.",
+        "tags": [
+          "heart"
+        ]
+      },
+      {
+        "id": "cond_type2_diabetes_education",
+        "type": "condition",
+        "name": "Type 2 diabetes (educational)",
+        "summary": "Educational nutrition and lifestyle context alongside standard medical care.",
+        "tags": [
+          "metabolic"
+        ]
+      },
+      {
+        "id": "cond_insomnia_education",
+        "type": "condition",
+        "name": "Insomnia symptoms (educational)",
+        "summary": "Educational sleep-behavior context; persistent insomnia needs clinical care.",
+        "tags": [
+          "sleep"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "claim_omega3_triglycerides",
+      "statement": "EPA/DHA supplementation can lower triglycerides in adults with hypertriglyceridemia.",
+      "subject_id": "supp_omega3",
+      "object_id": "lipid_metabolism",
+      "relation": "supports",
+      "evidence_grade": "guideline",
+      "status": "accepted",
+      "source_ids": [
+        "src_aha_omega3_2019",
+        "src_omega3_triglycerides_meta"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "population": "Adults with elevated triglycerides",
+      "dose": "Often studied in gram-range EPA/DHA doses under clinical supervision",
+      "contraindications": "Discuss bleeding risk and medications with a clinician"
+    },
+    {
+      "id": "claim_omega3_heart_goal",
+      "statement": "Omega-3 fatty acids are relevant to heart-health education, especially triglyceride management.",
+      "subject_id": "epa_dha",
+      "object_id": "goal_heart",
+      "relation": "supports",
+      "evidence_grade": "guideline",
+      "status": "accepted",
+      "source_ids": [
+        "src_aha_omega3_2019"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_fatty_fish_epa",
+      "statement": "Fatty fish are a primary food source of EPA and DHA.",
+      "subject_id": "fatty_fish",
+      "object_id": "epa_dha",
+      "relation": "supports",
+      "evidence_grade": "guideline",
+      "status": "accepted",
+      "source_ids": [
+        "src_mozaffarian_omega3_2011"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "context": "Composition/exposure relationship used educationally"
+    },
+    {
+      "id": "claim_creatine_mps",
+      "statement": "Creatine monohydrate supplementation supports high-intensity exercise performance and lean mass gains with training.",
+      "subject_id": "supp_creatine_monohydrate",
+      "object_id": "muscle_protein_synthesis",
+      "relation": "supports",
+      "evidence_grade": "guideline",
+      "status": "accepted",
+      "source_ids": [
+        "src_creatine_issn_2017"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "population": "Healthy adults engaging in resistance/high-intensity training",
+      "dose": "Common loading then ~3–5 g/day protocols in sports nutrition literature"
+    },
+    {
+      "id": "claim_creatine_brain_emerging",
+      "statement": "Creatine may support some cognitive outcomes in specific contexts; evidence is promising but not as mature as for exercise performance.",
+      "subject_id": "supp_creatine_monohydrate",
+      "object_id": "goal_brain",
+      "relation": "may_support",
+      "evidence_grade": "systematic_review",
+      "status": "emerging",
+      "source_ids": [
+        "src_creatine_cognition_2023"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_mag_sleep_emerging",
+      "statement": "Magnesium supplementation has mixed evidence for primary insomnia; deficiency correction differs from universal sleep use.",
+      "subject_id": "supp_magnesium_glycinate",
+      "object_id": "goal_sleep",
+      "relation": "may_support",
+      "evidence_grade": "systematic_review",
+      "status": "emerging",
+      "source_ids": [
+        "src_magnesium_sleep_2021"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "population": "Often studied in older adults; results inconsistent"
+    },
+    {
+      "id": "claim_vitd_deficiency",
+      "statement": "Vitamin D supplementation is indicated to correct deficiency per clinical guidelines; routine high-dose use without indication is not well supported for all outcomes.",
+      "subject_id": "supp_vitamin_d3",
+      "object_id": "hormonal_regulation",
+      "relation": "supports",
+      "evidence_grade": "guideline",
+      "status": "accepted",
+      "source_ids": [
+        "src_vitamin_d_endo_2011"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "contraindications": "Risk of toxicity at excessive doses; check levels when clinically appropriate"
+    },
+    {
+      "id": "claim_vitd_bone",
+      "statement": "Vitamin D (often with calcium when appropriate) is relevant to fracture-risk education; effect sizes depend on baseline status and co-interventions.",
+      "subject_id": "vitamin_d",
+      "object_id": "goal_longevity",
+      "relation": "may_support",
+      "evidence_grade": "systematic_review",
+      "status": "emerging",
+      "source_ids": [
+        "src_vitamin_d_bone_meta"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_aerobic_bdnf",
+      "statement": "Aerobic and other physical exercise can increase circulating BDNF in humans.",
+      "subject_id": "aerobic_exercise",
+      "object_id": "bdnf_signaling",
+      "relation": "supports",
+      "evidence_grade": "systematic_review",
+      "status": "accepted",
+      "source_ids": [
+        "src_exercise_bdnf_meta"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_exercise_who",
+      "statement": "Meeting WHO physical activity guidelines supports cardiometabolic and longevity-related outcomes at population level.",
+      "subject_id": "aerobic_exercise",
+      "object_id": "goal_longevity",
+      "relation": "supports",
+      "evidence_grade": "guideline",
+      "status": "accepted",
+      "source_ids": [
+        "src_who_physical_activity_2020"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_hiit_cardio",
+      "statement": "HIIT can improve cardiometabolic markers similarly or efficiently compared with some moderate continuous protocols.",
+      "subject_id": "hiit",
+      "object_id": "insulin_sensitivity",
+      "relation": "supports",
+      "evidence_grade": "systematic_review",
+      "status": "accepted",
+      "source_ids": [
+        "src_hiit_cardiometabolic_meta"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "population": "Often studied in adults; screening needed for those with cardiovascular disease"
+    },
+    {
+      "id": "claim_resistance_muscle",
+      "statement": "Resistance training supports muscle mass and function, including in older adults.",
+      "subject_id": "resistance_training",
+      "object_id": "goal_muscle",
+      "relation": "supports",
+      "evidence_grade": "systematic_review",
+      "status": "accepted",
+      "source_ids": [
+        "src_resistance_sarcopenia",
+        "src_who_physical_activity_2020"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_sleep_duration",
+      "statement": "Adults generally need sufficient sleep duration (commonly ~7+ hours) for health; individual needs vary.",
+      "subject_id": "sleep_hygiene",
+      "object_id": "sleep_architecture",
+      "relation": "supports",
+      "evidence_grade": "guideline",
+      "status": "accepted",
+      "source_ids": [
+        "src_sleep_duration_consensus"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_cbti_insomnia",
+      "statement": "Behavioral treatments such as CBT-I are first-line for chronic insomnia disorder in adults.",
+      "subject_id": "sleep_hygiene",
+      "object_id": "cond_insomnia_education",
+      "relation": "supports",
+      "evidence_grade": "guideline",
+      "status": "accepted",
+      "source_ids": [
+        "src_cbt_i_guideline"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "context": "Educational pointer to evidence-based care; not a substitute for clinical therapy"
+    },
+    {
+      "id": "claim_sleep_glymphatic",
+      "statement": "Sleep is biologically linked to brain clearance processes; lifestyle advice focuses on protecting sleep rather than unproven 'glymphatic hacks'.",
+      "subject_id": "sleep_architecture",
+      "object_id": "glymphatic_clearance",
+      "relation": "associated_with",
+      "evidence_grade": "mechanistic",
+      "status": "emerging",
+      "source_ids": [
+        "src_sleep_duration_consensus"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "context": "Mechanistic framing; human interventional evidence for specific clearance enhancers is limited"
+    },
+    {
+      "id": "claim_med_diet_cvd",
+      "statement": "A Mediterranean-style dietary pattern can reduce major cardiovascular events in high-risk adults.",
+      "subject_id": "mediterranean_pattern",
+      "object_id": "goal_heart",
+      "relation": "supports",
+      "evidence_grade": "rct_large",
+      "status": "accepted",
+      "source_ids": [
+        "src_med_diet_predimed"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_evoo_med",
+      "statement": "Extra virgin olive oil is a defining fat source within Mediterranean pattern interventions.",
+      "subject_id": "extra_virgin_olive_oil",
+      "object_id": "mediterranean_pattern",
+      "relation": "supports",
+      "evidence_grade": "rct_large",
+      "status": "accepted",
+      "source_ids": [
+        "src_med_diet_predimed"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_dash_bp",
+      "statement": "DASH-style dietary patterns can lower blood pressure.",
+      "subject_id": "leafy_greens",
+      "object_id": "blood_pressure_regulation",
+      "relation": "supports",
+      "evidence_grade": "rct_large",
+      "status": "accepted",
+      "source_ids": [
+        "src_dash_bp"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "context": "DASH is a pattern; leafy greens exemplify potassium-rich vegetables within it"
+    },
+    {
+      "id": "claim_beet_nitrate_bp",
+      "statement": "Dietary nitrate from beetroot can reduce blood pressure in adults in controlled studies.",
+      "subject_id": "beetroot",
+      "object_id": "nitric_oxide_pathway",
+      "relation": "supports",
+      "evidence_grade": "systematic_review",
+      "status": "accepted",
+      "source_ids": [
+        "src_nitrate_bp_meta"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_nitrate_cbf",
+      "statement": "Nitrate-related NO pathways are biologically relevant to blood flow; cognitive outcome evidence is mixed and context-dependent.",
+      "subject_id": "nitrate",
+      "object_id": "cerebral_blood_flow",
+      "relation": "may_support",
+      "evidence_grade": "mechanistic",
+      "status": "emerging",
+      "source_ids": [
+        "src_nitrate_bp_meta"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_blueberry_cognition",
+      "statement": "Blueberry interventions have shown memory-related benefits in some older-adult trials.",
+      "subject_id": "blueberries",
+      "object_id": "goal_brain",
+      "relation": "may_support",
+      "evidence_grade": "rct_small",
+      "status": "emerging",
+      "source_ids": [
+        "src_blueberry_cognitive"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_polyphenols_inflammation",
+      "statement": "Polyphenol-rich dietary patterns are associated with favorable inflammatory and vascular markers; causal specificity varies by compound.",
+      "subject_id": "polyphenols",
+      "object_id": "chronic_inflammation",
+      "relation": "may_support",
+      "evidence_grade": "observational",
+      "status": "emerging",
+      "source_ids": [
+        "src_blueberry_cognitive",
+        "src_med_diet_predimed"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_fiber_gut",
+      "statement": "Higher dietary fiber intake supports gut function and cardiometabolic risk markers per public-health guidance.",
+      "subject_id": "fiber",
+      "object_id": "microbiome_diversity",
+      "relation": "supports",
+      "evidence_grade": "guideline",
+      "status": "accepted",
+      "source_ids": [
+        "src_fiber_who"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_fermented_gut",
+      "statement": "Fermented foods can be part of microbiome-supportive dietary patterns; strain-specific effects vary.",
+      "subject_id": "fermented_foods",
+      "object_id": "gut_brain_axis",
+      "relation": "may_support",
+      "evidence_grade": "observational",
+      "status": "emerging",
+      "source_ids": [
+        "src_fiber_who"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_protein_mps",
+      "statement": "Adequate protein intake combined with resistance training supports muscle protein synthesis.",
+      "subject_id": "protein",
+      "object_id": "muscle_protein_synthesis",
+      "relation": "supports",
+      "evidence_grade": "guideline",
+      "status": "accepted",
+      "source_ids": [
+        "src_protein_issn"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "dose": "ISSN discusses per-meal and daily targets depending on training status"
+    },
+    {
+      "id": "claim_eggs_choline",
+      "statement": "Eggs are a practical food source of choline.",
+      "subject_id": "eggs",
+      "object_id": "choline",
+      "relation": "supports",
+      "evidence_grade": "guideline",
+      "status": "accepted",
+      "source_ids": [
+        "src_choline_efsa"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_choline_myelin",
+      "statement": "Choline is required for phosphatidylcholine and acetylcholine pathways relevant to membrane/myelin biology; supplementation benefits depend on baseline intake.",
+      "subject_id": "choline",
+      "object_id": "myelin_integrity",
+      "relation": "associated_with",
+      "evidence_grade": "guideline",
+      "status": "emerging",
+      "source_ids": [
+        "src_choline_efsa"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_b12_myelin",
+      "statement": "Vitamin B12 deficiency can impair neurological function including myelin-related pathways; correction is medical care.",
+      "subject_id": "vitamin_b12",
+      "object_id": "myelin_integrity",
+      "relation": "supports",
+      "evidence_grade": "observational",
+      "status": "accepted",
+      "source_ids": [
+        "src_b12_deficiency_review"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "population": "Deficiency states; not a license for megadoses in replete people"
+    },
+    {
+      "id": "claim_curcumin_bioavailability",
+      "statement": "Unformulated curcumin has poor bioavailability; piperine or specialized formulations change exposure.",
+      "subject_id": "curcumin",
+      "object_id": "piperine",
+      "relation": "modulates",
+      "evidence_grade": "observational",
+      "status": "accepted",
+      "source_ids": [
+        "src_curcumin_bioavailability"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "context": "Pharmacokinetic fact, not proof of clinical benefit for all claimed diseases"
+    },
+    {
+      "id": "claim_curcumin_inflammation_emerging",
+      "statement": "Curcumin supplements show anti-inflammatory marker changes in some trials; clinical importance varies and product quality differs.",
+      "subject_id": "supp_curcumin",
+      "object_id": "chronic_inflammation",
+      "relation": "may_support",
+      "evidence_grade": "rct_small",
+      "status": "emerging",
+      "source_ids": [
+        "src_curcumin_bioavailability"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_berberine_glucose",
+      "statement": "Berberine has evidence for improving glycemic markers in type 2 diabetes contexts but has important drug-interaction risks.",
+      "subject_id": "supp_berberine",
+      "object_id": "insulin_sensitivity",
+      "relation": "may_support",
+      "evidence_grade": "systematic_review",
+      "status": "emerging",
+      "source_ids": [
+        "src_berberine_glucose_meta"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "contraindications": "Not for unsupervised use with prescription drugs",
+      "interactions": "May interact with CYP substrates and other medications; clinician oversight required"
+    },
+    {
+      "id": "claim_ashwagandha_stress",
+      "statement": "Ashwagandha has RCT evidence for reducing stress/anxiety scores in some adult samples.",
+      "subject_id": "supp_ashwagandha",
+      "object_id": "goal_energy",
+      "relation": "may_support",
+      "evidence_grade": "rct_small",
+      "status": "emerging",
+      "source_ids": [
+        "src_ashwagandha_stress"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "population": "Selected adult volunteers; quality and thyroid considerations apply"
+    },
+    {
+      "id": "claim_bacopa_memory",
+      "statement": "Bacopa monnieri has systematic-review support for some memory outcomes with weeks of use.",
+      "subject_id": "supp_bacopa",
+      "object_id": "goal_brain",
+      "relation": "may_support",
+      "evidence_grade": "systematic_review",
+      "status": "emerging",
+      "source_ids": [
+        "src_bacopa_memory"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "timing": "Often studied over 8–12 weeks"
+    },
+    {
+      "id": "claim_lions_mane_insufficient",
+      "statement": "Lion's mane has preliminary human data for mild cognitive impairment; evidence is insufficient for strong general claims.",
+      "subject_id": "supp_lions_mane",
+      "object_id": "goal_brain",
+      "relation": "insufficient_evidence_for",
+      "evidence_grade": "insufficient",
+      "status": "emerging",
+      "source_ids": [
+        "src_lions_mane_pilot"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "context": "Small/pilot literature; avoid overclaiming"
+    },
+    {
+      "id": "claim_resveratrol_insufficient",
+      "statement": "Despite popular marketing, many clinical outcome claims for resveratrol remain insufficiently established in humans.",
+      "subject_id": "resveratrol",
+      "object_id": "goal_longevity",
+      "relation": "insufficient_evidence_for",
+      "evidence_grade": "insufficient",
+      "status": "emerging",
+      "source_ids": [
+        "src_resveratrol_human_review"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_cold_exposure_mixed",
+      "statement": "Cold exposure has interesting physiological effects; many wellness claims outpace high-quality human outcome evidence.",
+      "subject_id": "cold_exposure",
+      "object_id": "goal_recovery",
+      "relation": "insufficient_evidence_for",
+      "evidence_grade": "insufficient",
+      "status": "emerging",
+      "source_ids": [
+        "src_cold_water_review"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_tre_metabolic",
+      "statement": "Time-restricted eating can improve some cardiometabolic markers, often alongside reduced energy intake; it is not universally superior to calorie control.",
+      "subject_id": "time_restricted_eating",
+      "object_id": "insulin_sensitivity",
+      "relation": "may_support",
+      "evidence_grade": "systematic_review",
+      "status": "emerging",
+      "source_ids": [
+        "src_tre_review"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "contraindications": "May be inappropriate in pregnancy, eating disorders, some diabetes regimens—seek clinical advice"
+    },
+    {
+      "id": "claim_meditation_stress",
+      "statement": "Mindfulness-based interventions can reduce symptoms for some psychiatric and stress-related outcomes.",
+      "subject_id": "meditation",
+      "object_id": "goal_recovery",
+      "relation": "supports",
+      "evidence_grade": "systematic_review",
+      "status": "accepted",
+      "source_ids": [
+        "src_mindfulness_apa"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_daylight_circadian",
+      "statement": "Appropriately timed light exposure is a primary zeitgeber for human circadian rhythms.",
+      "subject_id": "daylight_exposure",
+      "object_id": "circadian_rhythm",
+      "relation": "supports",
+      "evidence_grade": "observational",
+      "status": "accepted",
+      "source_ids": [
+        "src_light_circadian"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_social_longevity",
+      "statement": "Stronger social relationships are associated with lower mortality risk.",
+      "subject_id": "social_connection",
+      "object_id": "goal_longevity",
+      "relation": "associated_with",
+      "evidence_grade": "systematic_review",
+      "status": "accepted",
+      "source_ids": [
+        "src_social_longevity"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_alcohol_reduction",
+      "statement": "Reducing alcohol intake lowers attributable disease burden; no clear safe level for cancer risk.",
+      "subject_id": "alcohol_reduction",
+      "object_id": "goal_longevity",
+      "relation": "supports",
+      "evidence_grade": "systematic_review",
+      "status": "accepted",
+      "source_ids": [
+        "src_alcohol_cancer"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_smoking_cessation",
+      "statement": "Smoking cessation produces large health benefits; pharmacologic and behavioral supports are evidence-based.",
+      "subject_id": "smoking_cessation",
+      "object_id": "goal_longevity",
+      "relation": "supports",
+      "evidence_grade": "systematic_review",
+      "status": "accepted",
+      "source_ids": [
+        "src_smoking_cessation_cochrane"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_upa_reduction",
+      "statement": "Higher ultra-processed food exposure is associated with multiple adverse health outcomes in umbrella reviews of meta-analyses.",
+      "subject_id": "ultra_processed_reduction",
+      "object_id": "goal_inflammation",
+      "relation": "supports",
+      "evidence_grade": "systematic_review",
+      "status": "accepted",
+      "source_ids": [
+        "src_upa_bmj"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_iron_vitc",
+      "statement": "Vitamin C enhances non-heme iron absorption when co-ingested.",
+      "subject_id": "vitamin_c",
+      "object_id": "iron",
+      "relation": "modulates",
+      "evidence_grade": "observational",
+      "status": "accepted",
+      "source_ids": [
+        "src_iron_vitc"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "context": "Absorption cofactor fact"
+    },
+    {
+      "id": "claim_caffeine_iron_avoid",
+      "statement": "Coffee/tea polyphenols and caffeine-containing beverages can inhibit non-heme iron absorption when taken with iron-rich meals.",
+      "subject_id": "caffeine",
+      "object_id": "iron",
+      "relation": "modulates",
+      "evidence_grade": "observational",
+      "status": "emerging",
+      "source_ids": [
+        "src_iron_vitc"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "timing": "Separate tea/coffee from iron-focused meals when iron status is a concern"
+    },
+    {
+      "id": "claim_coq10_hf",
+      "statement": "CoQ10 has been studied in heart failure; use is adjunctive and clinical, not a self-treatment substitute.",
+      "subject_id": "supp_coq10",
+      "object_id": "mitochondrial_function",
+      "relation": "may_support",
+      "evidence_grade": "systematic_review",
+      "status": "emerging",
+      "source_ids": [
+        "src_coq10_hf_meta"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "population": "Clinical populations under medical care"
+    },
+    {
+      "id": "claim_green_tea_bp",
+      "statement": "Green tea catechins have meta-analytic evidence for small blood-pressure reductions.",
+      "subject_id": "green_tea_matcha",
+      "object_id": "blood_pressure_regulation",
+      "relation": "may_support",
+      "evidence_grade": "systematic_review",
+      "status": "emerging",
+      "source_ids": [
+        "src_green_tea_catechins"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_glycine_sleep",
+      "statement": "Evening glycine has limited RCT evidence for subjective sleep quality improvements.",
+      "subject_id": "supp_glycine",
+      "object_id": "goal_sleep",
+      "relation": "may_support",
+      "evidence_grade": "rct_small",
+      "status": "emerging",
+      "source_ids": [
+        "src_glycine_sleep"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "dose": "Studied around 3 g before bedtime in early trials"
+    },
+    {
+      "id": "claim_inflammation_goal_med",
+      "statement": "Mediterranean-pattern eating supports educational goals around chronic inflammation and cardiometabolic risk.",
+      "subject_id": "mediterranean_pattern",
+      "object_id": "goal_inflammation",
+      "relation": "supports",
+      "evidence_grade": "rct_large",
+      "status": "accepted",
+      "source_ids": [
+        "src_med_diet_predimed"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_hiit_bdnf_goal",
+      "statement": "HIIT and vigorous exercise are among strategies linked to BDNF-related adaptations and brain-health goals.",
+      "subject_id": "hiit",
+      "object_id": "goal_brain",
+      "relation": "may_support",
+      "evidence_grade": "systematic_review",
+      "status": "emerging",
+      "source_ids": [
+        "src_exercise_bdnf_meta",
+        "src_hiit_cardiometabolic_meta"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_walnuts_heart",
+      "statement": "Walnuts as part of healthy dietary patterns contribute unsaturated fats relevant to heart-health education.",
+      "subject_id": "walnuts",
+      "object_id": "goal_heart",
+      "relation": "may_support",
+      "evidence_grade": "rct_large",
+      "status": "emerging",
+      "source_ids": [
+        "src_med_diet_predimed"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation",
+      "context": "Nuts were an intervention arm component in PREDIMED"
+    },
+    {
+      "id": "claim_legumes_fiber",
+      "statement": "Legumes are practical contributors of fiber and plant protein in cardiometabolic dietary patterns.",
+      "subject_id": "legumes",
+      "object_id": "fiber",
+      "relation": "supports",
+      "evidence_grade": "guideline",
+      "status": "accepted",
+      "source_ids": [
+        "src_fiber_who"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    },
+    {
+      "id": "claim_oxidative_exercise",
+      "statement": "Regular exercise favorably modulates oxidative stress and antioxidant defenses over time despite acute ROS production.",
+      "subject_id": "aerobic_exercise",
+      "object_id": "oxidative_stress",
+      "relation": "modulates",
+      "evidence_grade": "systematic_review",
+      "status": "emerging",
+      "source_ids": [
+        "src_exercise_bdnf_meta",
+        "src_who_physical_activity_2020"
+      ],
+      "last_reviewed_at": "2026-08-02",
+      "reviewed_by": "seed-curation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src_mozaffarian_omega3_2011",
+      "title": "Omega-3 fatty acids and cardiovascular disease: effects on risk factors, molecular pathways, and clinical events",
+      "year": 2011,
+      "source_type": "narrative_review",
+      "authors": "Mozaffarian D, Wu JH",
+      "pmid": "22007047",
+      "doi": "10.1016/j.jacc.2011.06.063"
+    },
+    {
+      "id": "src_omega3_triglycerides_meta",
+      "title": "Effect of omega-3 fatty acids on cardiovascular outcomes: a systematic review and meta-analysis",
+      "year": 2021,
+      "source_type": "meta_analysis",
+      "pmid": "34256057",
+      "doi": "10.1016/j.eclinm.2021.100997"
+    },
+    {
+      "id": "src_aha_omega3_2019",
+      "title": "Omega-3 Fatty Acids for the Management of Hypertriglyceridemia: A Science Advisory From the American Heart Association",
+      "year": 2019,
+      "source_type": "guideline",
+      "pmid": "31422671",
+      "doi": "10.1161/CIR.0000000000000709"
+    },
+    {
+      "id": "src_creatine_issn_2017",
+      "title": "International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine",
+      "year": 2017,
+      "source_type": "guideline",
+      "pmid": "28615996",
+      "doi": "10.1186/s12970-017-0173-z"
+    },
+    {
+      "id": "src_creatine_cognition_2023",
+      "title": "Effects of creatine supplementation on cognitive function of healthy individuals: A systematic review of randomized controlled trials",
+      "year": 2023,
+      "source_type": "systematic_review",
+      "pmid": "37395795",
+      "doi": "10.1080/15360288.2023.2229260"
+    },
+    {
+      "id": "src_magnesium_sleep_2021",
+      "title": "The effect of magnesium supplementation on primary insomnia in the elderly: systematic review",
+      "year": 2021,
+      "source_type": "systematic_review",
+      "pmid": "35184264",
+      "doi": "10.3390/nu14030523",
+      "notes": "Evidence mixed; grade cautiously."
+    },
+    {
+      "id": "src_vitamin_d_endo_2011",
+      "title": "Evaluation, treatment, and prevention of vitamin D deficiency: an Endocrine Society clinical practice guideline",
+      "year": 2011,
+      "source_type": "guideline",
+      "pmid": "21646368",
+      "doi": "10.1210/jc.2011-0385"
+    },
+    {
+      "id": "src_vitamin_d_bone_meta",
+      "title": "Vitamin D supplementation and prevention of fractures: updated meta-analysis",
+      "year": 2022,
+      "source_type": "meta_analysis",
+      "pmid": "35174893",
+      "doi": "10.1016/S2213-8587(22)00035-0"
+    },
+    {
+      "id": "src_exercise_bdnf_meta",
+      "title": "The effects of physical exercise on brain-derived neurotrophic factor in healthy humans: A review",
+      "year": 2018,
+      "source_type": "systematic_review",
+      "pmid": "29468814",
+      "doi": "10.1111/sms.13075"
+    },
+    {
+      "id": "src_who_physical_activity_2020",
+      "title": "WHO guidelines on physical activity and sedentary behaviour",
+      "year": 2020,
+      "source_type": "guideline",
+      "pmid": "33239009",
+      "doi": "10.1136/bjsports-2020-102955"
+    },
+    {
+      "id": "src_hiit_cardiometabolic_meta",
+      "title": "Effectiveness of High-Intensity Interval Training for Cardiometabolic Outcomes",
+      "year": 2019,
+      "source_type": "meta_analysis",
+      "pmid": "31095319",
+      "doi": "10.1136/bjsports-2018-099928"
+    },
+    {
+      "id": "src_resistance_sarcopenia",
+      "title": "Resistance exercise training in older people: an update",
+      "year": 2022,
+      "source_type": "systematic_review",
+      "pmid": "35393955",
+      "doi": "10.1007/s40520-022-02122-y"
+    },
+    {
+      "id": "src_sleep_duration_consensus",
+      "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society",
+      "year": 2015,
+      "source_type": "guideline",
+      "pmid": "26039963",
+      "doi": "10.5665/sleep.4716"
+    },
+    {
+      "id": "src_cbt_i_guideline",
+      "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
+      "year": 2021,
+      "source_type": "guideline",
+      "pmid": "33550976",
+      "doi": "10.5664/jcsm.8986"
+    },
+    {
+      "id": "src_med_diet_predimed",
+      "title": "Primary prevention of cardiovascular disease with a Mediterranean diet supplemented with extra-virgin olive oil or nuts",
+      "year": 2018,
+      "source_type": "rct",
+      "authors": "Estruch R et al. (PREDIMED)",
+      "pmid": "29897866",
+      "doi": "10.1056/NEJMoa1800389"
+    },
+    {
+      "id": "src_dash_bp",
+      "title": "A clinical trial of the effects of dietary patterns on blood pressure (DASH)",
+      "year": 1997,
+      "source_type": "rct",
+      "pmid": "9099655",
+      "doi": "10.1056/NEJM199704173361601"
+    },
+    {
+      "id": "src_nitrate_bp_meta",
+      "title": "Inorganic nitrate and beetroot juice supplementation reduces blood pressure in adults: a systematic review and meta-analysis",
+      "year": 2013,
+      "source_type": "meta_analysis",
+      "pmid": "23571483",
+      "doi": "10.3945/jn.112.170233"
+    },
+    {
+      "id": "src_blueberry_cognitive",
+      "title": "Blueberry supplementation improves memory in older adults",
+      "year": 2010,
+      "source_type": "rct",
+      "pmid": "20047325",
+      "doi": "10.1021/jf9029332"
+    },
+    {
+      "id": "src_fiber_who",
+      "title": "Carbohydrate intake for adults and children: WHO guideline",
+      "year": 2023,
+      "source_type": "guideline",
+      "pmid": "37523456",
+      "doi": "10.2471/WHO.NMH.NHD.23.1",
+      "notes": "Fiber guidance within WHO carbohydrate guideline context."
+    },
+    {
+      "id": "src_protein_issn",
+      "title": "International Society of Sports Nutrition Position Stand: protein and exercise",
+      "year": 2017,
+      "source_type": "guideline",
+      "pmid": "28642676",
+      "doi": "10.1186/s12970-017-0177-8"
+    },
+    {
+      "id": "src_choline_efsa",
+      "title": "Dietary Reference Values for choline",
+      "year": 2016,
+      "source_type": "guideline",
+      "pmid": "32638511",
+      "doi": "10.2903/j.efsa.2016.4484"
+    },
+    {
+      "id": "src_b12_deficiency_review",
+      "title": "Vitamin B12 deficiency",
+      "year": 2013,
+      "source_type": "narrative_review",
+      "pmid": "23391688",
+      "doi": "10.1056/NEJMcp1113996"
+    },
+    {
+      "id": "src_curcumin_bioavailability",
+      "title": "Bioavailability of curcumin: problems and promises",
+      "year": 2007,
+      "source_type": "narrative_review",
+      "pmid": "17999464",
+      "doi": "10.1124/mp.107.027284"
+    },
+    {
+      "id": "src_berberine_glucose_meta",
+      "title": "Berberine in the treatment of type 2 diabetes mellitus: a systemic review and meta-analysis",
+      "year": 2012,
+      "source_type": "meta_analysis",
+      "pmid": "23107391",
+      "doi": "10.1155/2012/591654"
+    },
+    {
+      "id": "src_ashwagandha_stress",
+      "title": "A prospective, randomized double-blind, placebo-controlled study of safety and efficacy of a high-concentration full-spectrum extract of ashwagandha root in reducing stress and anxiety in adults",
+      "year": 2012,
+      "source_type": "rct",
+      "pmid": "23439798",
+      "doi": "10.4103/0974-7788.100811"
+    },
+    {
+      "id": "src_bacopa_memory",
+      "title": "Examination of the efficacy of Bacopa monnieri on cognitive performance",
+      "year": 2013,
+      "source_type": "systematic_review",
+      "pmid": "24252493",
+      "doi": "10.1089/acm.2013.0119"
+    },
+    {
+      "id": "src_lions_mane_pilot",
+      "title": "Improving effects of the mushroom Yamabushitake (Hericium erinaceus) on mild cognitive impairment",
+      "year": 2009,
+      "source_type": "rct",
+      "pmid": "18844328",
+      "doi": "10.1002/ptr.2634"
+    },
+    {
+      "id": "src_resveratrol_human_review",
+      "title": "Resveratrol and health — a comprehensive review of human clinical trials",
+      "year": 2018,
+      "source_type": "systematic_review",
+      "pmid": "29945327",
+      "doi": "10.1002/mnfr.201700838",
+      "notes": "Many outcomes remain inconclusive."
+    },
+    {
+      "id": "src_cold_water_review",
+      "title": "Cold water immersion: kill or cure?",
+      "year": 2017,
+      "source_type": "narrative_review",
+      "pmid": "28827311",
+      "doi": "10.1113/EP086283"
+    },
+    {
+      "id": "src_tre_review",
+      "title": "Time-restricted eating for cardiometabolic health",
+      "year": 2022,
+      "source_type": "systematic_review",
+      "pmid": "34993569",
+      "doi": "10.1210/endrev/bnab027"
+    },
+    {
+      "id": "src_mindfulness_apa",
+      "title": "Mindfulness-based interventions for psychiatric disorders: A systematic review and meta-analysis",
+      "year": 2018,
+      "source_type": "meta_analysis",
+      "pmid": "29126747",
+      "doi": "10.1016/j.cpr.2017.10.011"
+    },
+    {
+      "id": "src_light_circadian",
+      "title": "Light as a circadian stimulus for architectural lighting",
+      "year": 2018,
+      "source_type": "narrative_review",
+      "pmid": "29235924",
+      "doi": "10.1177/1477153516682368"
+    },
+    {
+      "id": "src_social_longevity",
+      "title": "Social relationships and mortality risk: a meta-analytic review",
+      "year": 2010,
+      "source_type": "meta_analysis",
+      "pmid": "20668659",
+      "doi": "10.1371/journal.pmed.1000316"
+    },
+    {
+      "id": "src_alcohol_cancer",
+      "title": "Alcohol use and burden for 195 countries and territories, 1990-2016: a systematic analysis for the Global Burden of Disease Study 2016",
+      "year": 2018,
+      "source_type": "systematic_review",
+      "pmid": "30146330",
+      "doi": "10.1016/S0140-6736(18)31310-2"
+    },
+    {
+      "id": "src_smoking_cessation_cochrane",
+      "title": "Pharmacological interventions for smoking cessation: an overview and network meta-analysis",
+      "year": 2013,
+      "source_type": "systematic_review",
+      "pmid": "23728690",
+      "doi": "10.1002/14651858.CD009329.pub2"
+    },
+    {
+      "id": "src_upa_bmj",
+      "title": "Ultra-processed food exposure and adverse health outcomes: umbrella review of epidemiological meta-analyses",
+      "year": 2024,
+      "source_type": "systematic_review",
+      "pmid": "38418082",
+      "doi": "10.1136/bmj-2023-077310"
+    },
+    {
+      "id": "src_iron_vitc",
+      "title": "Vitamin C and iron absorption",
+      "year": 2004,
+      "source_type": "narrative_review",
+      "pmid": "15066257",
+      "doi": "10.1007/s00394-004-1105-y"
+    },
+    {
+      "id": "src_coq10_hf_meta",
+      "title": "Coenzyme Q10 for heart failure",
+      "year": 2021,
+      "source_type": "systematic_review",
+      "pmid": "33661541",
+      "doi": "10.1002/14651858.CD008684.pub3"
+    },
+    {
+      "id": "src_green_tea_catechins",
+      "title": "Green tea catechins and blood pressure: a systematic review and meta-analysis of randomised controlled trials",
+      "year": 2014,
+      "source_type": "meta_analysis",
+      "pmid": "25199977",
+      "doi": "10.1038/ejcn.2014.178"
+    },
+    {
+      "id": "src_glycine_sleep",
+      "title": "Subjective effects of glycine ingestion before bedtime on sleep quality",
+      "year": 2006,
+      "source_type": "rct",
+      "pmid": "22214254",
+      "doi": "10.1111/j.1479-8425.2006.00193.x"
+    }
+  ]
+}

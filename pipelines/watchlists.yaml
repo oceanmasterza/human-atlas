@@ -1,0 +1,55 @@
+# Entity literature watchlists for Human Atlas pipelines.
+# Queries are discovery aids only — results never auto-publish claims.
+
+version: 1
+
+watches:
+  - entity_id: epa_dha
+    label: EPA/DHA omega-3
+    pubmed_query: '(EPA OR DHA OR "omega-3") AND (triglyceride OR cardiovascular) AND (meta-analysis[pt] OR systematic[sb] OR randomized controlled trial[pt])'
+    openalex_search: omega-3 EPA DHA triglycerides cardiovascular
+
+  - entity_id: supp_creatine_monohydrate
+    label: Creatine monohydrate
+    pubmed_query: 'creatine supplementation AND (muscle OR cognition OR brain) AND (meta-analysis[pt] OR systematic[sb] OR randomized controlled trial[pt])'
+    openalex_search: creatine supplementation muscle cognition
+
+  - entity_id: vitamin_d
+    label: Vitamin D
+    pubmed_query: '"vitamin D" AND (deficiency OR fracture OR mortality) AND (meta-analysis[pt] OR guideline[pt] OR systematic[sb])'
+    openalex_search: vitamin D deficiency fracture guideline
+
+  - entity_id: hiit
+    label: HIIT
+    pubmed_query: '("high-intensity interval training" OR HIIT) AND (cardiometabolic OR insulin OR VO2) AND (meta-analysis[pt] OR systematic[sb])'
+    openalex_search: high-intensity interval training cardiometabolic
+
+  - entity_id: sleep_hygiene
+    label: Sleep
+    pubmed_query: '(insomnia OR "sleep duration") AND (CBT OR guideline OR mortality) AND (meta-analysis[pt] OR guideline[pt] OR systematic[sb])'
+    openalex_search: insomnia CBT-I sleep duration guideline
+
+  - entity_id: mediterranean_pattern
+    label: Mediterranean diet
+    pubmed_query: '("Mediterranean diet") AND (cardiovascular OR PREDIMED) AND (randomized controlled trial[pt] OR meta-analysis[pt])'
+    openalex_search: Mediterranean diet cardiovascular PREDIMED
+
+  - entity_id: beetroot
+    label: Dietary nitrate / beetroot
+    pubmed_query: '(beetroot OR "dietary nitrate") AND (blood pressure OR nitric oxide) AND (meta-analysis[pt] OR systematic[sb] OR randomized controlled trial[pt])'
+    openalex_search: beetroot dietary nitrate blood pressure
+
+  - entity_id: supp_berberine
+    label: Berberine
+    pubmed_query: 'berberine AND (diabetes OR glucose OR HbA1c) AND (meta-analysis[pt] OR systematic[sb] OR randomized controlled trial[pt])'
+    openalex_search: berberine type 2 diabetes glucose
+
+  - entity_id: resveratrol
+    label: Resveratrol (watch for overclaiming)
+    pubmed_query: 'resveratrol AND (clinical trial[pt] OR meta-analysis[pt] OR systematic[sb])'
+    openalex_search: resveratrol human clinical trial
+
+  - entity_id: cold_exposure
+    label: Cold exposure
+    pubmed_query: '("cold water immersion" OR "cold exposure") AND (human OR randomized) AND (review[pt] OR clinical trial[pt])'
+    openalex_search: cold water immersion human physiological effects
