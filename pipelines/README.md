@@ -25,3 +25,14 @@ python -m pipelines.src.watch_pubmed --entity epa_dha --limit 10
 Each candidate file includes: entity_id, source API, identifiers (PMID/DOI/OpenAlex), title, year, study-type guess, abstract snippet, and `status: candidate`.
 
 Editors promote candidates into `knowledge/` via PR — never by renaming queue files into the package.
+
+## Hybrid AI ingest (GPU machine)
+
+PDF/full-text extraction on local 3×3090 + Gemini grounded verify:
+
+See [hybrid/README.md](hybrid/README.md) and [../docs/AI_PIPELINE.md](../docs/AI_PIPELINE.md).
+
+```bash
+pip install -r pipelines/hybrid/requirements.txt
+python -m pipelines.hybrid.run_batch --mock
+```

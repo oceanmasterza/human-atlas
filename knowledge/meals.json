@@ -1,0 +1,66 @@
+{
+  "meals": [
+    {
+      "id": "meal_brain_breakfast",
+      "name": "Brain Breakfast",
+      "summary": "Eggs, berries, and walnuts — choline, polyphenols, and ALA/omega-3 pattern foods.",
+      "goal_ids": ["goal_brain", "goal_inflammation"],
+      "supports": ["choline", "polyphenols", "goal_brain"],
+      "items": [
+        {"food_id": "eggs", "label": "Eggs", "notes": "Choline-rich"},
+        {"food_id": "blueberries", "label": "Blueberries", "notes": "Polyphenols"},
+        {"food_id": "walnuts", "label": "Walnuts", "notes": "Plant omega-3 ALA"}
+      ]
+    },
+    {
+      "id": "meal_nitric_oxide_bowl",
+      "name": "Nitric Oxide Bowl",
+      "summary": "Beetroot and leafy greens for dietary nitrate, olive oil for Mediterranean pattern fat.",
+      "goal_ids": ["goal_heart", "goal_brain"],
+      "supports": ["nitric_oxide_pathway", "blood_pressure_regulation"],
+      "items": [
+        {"food_id": "beetroot", "label": "Beetroot", "notes": "Dietary nitrate"},
+        {"food_id": "leafy_greens", "label": "Leafy greens", "notes": "Nitrate + potassium"},
+        {"food_id": "extra_virgin_olive_oil", "label": "EVOO", "notes": "Mediterranean pattern"}
+      ]
+    },
+    {
+      "id": "meal_mediterranean_plate",
+      "name": "Mediterranean Plate",
+      "summary": "Fatty fish, legumes, EVOO, and greens aligned with PREDIMED-style pattern education.",
+      "goal_ids": ["goal_heart", "goal_longevity", "goal_inflammation"],
+      "supports": ["mediterranean_pattern", "epa_dha", "fiber"],
+      "items": [
+        {"food_id": "fatty_fish", "label": "Fatty fish", "notes": "EPA/DHA"},
+        {"food_id": "legumes", "label": "Legumes", "notes": "Fiber + plant protein"},
+        {"food_id": "extra_virgin_olive_oil", "label": "EVOO", "notes": null},
+        {"food_id": "leafy_greens", "label": "Salad greens", "notes": null}
+      ]
+    },
+    {
+      "id": "meal_gut_support_bowl",
+      "name": "Gut Support Bowl",
+      "summary": "Fermented foods, legumes, and whole grains for fiber and microbiome-supportive pattern.",
+      "goal_ids": ["goal_gut", "goal_inflammation"],
+      "supports": ["microbiome_diversity", "fiber", "gut_brain_axis"],
+      "items": [
+        {"food_id": "fermented_foods", "label": "Fermented side", "notes": "Yogurt/kefir/kimchi"},
+        {"food_id": "legumes", "label": "Legumes", "notes": "Fiber"},
+        {"food_id": "whole_grains", "label": "Whole grains", "notes": "Fiber"}
+      ]
+    },
+    {
+      "id": "meal_recovery_dinner",
+      "name": "Recovery Dinner",
+      "summary": "Protein-forward plate with greens and olive oil to support MPS and recovery goals.",
+      "goal_ids": ["goal_muscle", "goal_recovery"],
+      "supports": ["muscle_protein_synthesis", "protein"],
+      "items": [
+        {"food_id": "eggs", "label": "Eggs or other protein", "notes": "Protein + choline"},
+        {"food_id": "leafy_greens", "label": "Greens", "notes": null},
+        {"food_id": "avocado", "label": "Avocado", "notes": "Meal fat"},
+        {"food_id": "extra_virgin_olive_oil", "label": "EVOO", "notes": null}
+      ]
+    }
+  ]
+}

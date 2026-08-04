@@ -34,3 +34,16 @@ When a new high-grade source appears to contradict an `accepted` claim, open a r
 ## AI assistance
 
 AI may draft summaries and suggest grades. AI must not silently promote claim status. Final acceptance is human.
+
+### Hybrid pipeline (swappable local + Google checker)
+
+See [AI_PIPELINE.md](AI_PIPELINE.md) and [MODEL_SWAP_AND_GOOGLE_CHECK.md](MODEL_SWAP_AND_GOOGLE_CHECK.md).
+
+1. **Discover** — local model ranks new literature (`pipelines.hybrid.discover`)
+2. **Research** — local model (any Ollama/vLLM tag you choose) extracts claims
+3. **Google check** — Gemini API (Workspace/AI Studio) confirms with search grounding
+4. **Atlas queue / drafts** — `pipelines/queue` + `data/drafts`; humans promote to `knowledge/`
+
+Swap gruntwork model anytime: `python -m pipelines.hybrid.models set research <tag>`
+
+Mock mode (`--mock`) exercises this path without GPUs or API keys.

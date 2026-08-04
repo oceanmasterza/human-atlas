@@ -18,32 +18,55 @@ Human Atlas is an open-source knowledge engine: a versioned, citable graph of bi
 
 | Path | Purpose |
 |------|---------|
-| `knowledge/` | Curated entities, claims, sources (semver'd) |
-| `schema/` | JSON Schema for all knowledge files |
-| `pipelines/` | PubMed / OpenAlex watch → review queue |
-| `apps/api` | Read API over the knowledge graph |
-| `apps/web` | Future reference client (placeholder) |
-| `docs/` | Mission, governance, editorial workflow |
-| `scripts/` | Validation and release helpers |
+| `knowledge/` | Curated entities, claims, sources, meals |
+| `data/human_atlas.db` | SQLite runtime database (generated) |
+| `schema/` | JSON Schema for knowledge files |
+| `pipelines/` | PubMed/OpenAlex auto-update + hybrid AI |
+| `apps/api` | API + DB + auto-update triggers |
+| `apps/web` | Searchable GUI |
+| `docs/` | Mission, governance, AI pipeline |
+| `scripts/` | Validate + seed DB |
 
-## Quick start
+## Run GUI + API + database
 
-```bash
-# Validate knowledge against schema
+```bat
+cd C:\Dev\HumanAtlas
 pip install -r requirements.txt
-python scripts/validate_knowledge.py
+python scripts\seed_database.py --force
+cd apps\api
+uvicorn main:app --host 127.0.0.1 --port 8000
+```
 
-# Run literature watch (writes candidates to pipelines/queue)
-python -m pipelines.src.watch_pubmed --limit 5
+Open **http://127.0.0.1:8000/**
 
-# Run the read API
-cd apps/api && pip install -r requirements.txt && uvicorn main:app --reload
+- Search foods, goals, claims, meals
+- Browse latest medical literature (PubMed + OpenAlex)
+- Add foods / goals / meals into the database
+- Button: **Search recent medical literature**
+
+API docs: http://127.0.0.1:8000/docs
+
+### Auto literature search (CLI)
+
+```bat
+python pipelines\src\auto_update.py --days 45 --limit 2
+```
+
+### Validate curated package
+
+```bat
+python scripts\validate_knowledge.py
+```
+
+## Hybrid AI (GPU machine)
+
+Swappable local discover + research models, Google Gemini checker — see [docs/AI_PIPELINE.md](docs/AI_PIPELINE.md) and [docs/MODEL_SWAP_AND_GOOGLE_CHECK.md](docs/MODEL_SWAP_AND_GOOGLE_CHECK.md).
+
+```bat
+python -m pipelines.hybrid.models show
+python -m pipelines.hybrid.run_pipeline --mock
 ```
 
 ## Knowledge version
 
-See `knowledge/VERSION` and `knowledge/CHANGELOG.md`. Clients should pin a knowledge release.
-
-## Status
-
-Foundation phase: schema, seed graph, validation CI, literature watch stub, and read API. User-facing product UI and regional purchasing come later.
+See `knowledge/VERSION` and `knowledge/CHANGELOG.md`.

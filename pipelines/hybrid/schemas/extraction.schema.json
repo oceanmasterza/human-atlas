@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://humanatlas.org/schema/extraction.schema.json",
+  "title": "HybridExtractionResult",
+  "type": "object",
+  "required": ["schema_version", "source_file", "extracted_at", "study", "claims"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "source_file": { "type": "string" },
+    "extracted_at": { "type": "string" },
+    "extractor": {
+      "type": "object",
+      "properties": {
+        "mode": { "type": "string", "enum": ["local_llm", "mock"] },
+        "model": { "type": "string" },
+        "base_url": { "type": "string" }
+      }
+    },
+    "study": {
+      "type": "object",
+      "required": ["title"],
+      "properties": {
+        "title": { "type": "string" },
+        "pmid": { "type": ["string", "null"] },
+        "doi": { "type": ["string", "null"] },
+        "year": { "type": ["integer", "null"] },
+        "study_type_guess": { "type": "string" },
+        "sample_size": { "type": ["integer", "string", "null"] },
+        "population": { "type": ["string", "null"] },
+        "abstract_or_excerpt": { "type": "string" }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim_text", "needs_external_verification"],
+        "properties": {
+          "claim_text": { "type": "string" },
+          "metric": { "type": ["string", "null"] },
+          "value": { "type": ["string", "number", "null"] },
+          "comparator": { "type": ["string", "null"] },
+          "population": { "type": ["string", "null"] },
+          "suggested_subject": { "type": ["string", "null"] },
+          "suggested_object": { "type": ["string", "null"] },
+          "suggested_relation": { "type": ["string", "null"] },
+          "suggested_evidence_grade": { "type": ["string", "null"] },
+          "needs_external_verification": { "type": "boolean" },
+          "verification_query": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "notes": { "type": "string" }
+  }
+}

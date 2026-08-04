@@ -1,0 +1,43 @@
+# Swappable local model roles for Human Atlas hybrid ingest.
+# Override any role via CLI (--discover-model / --research-model) or .env.
+# Google checker is NOT listed here — always Gemini / Google API.
+
+version: 1
+
+defaults:
+  provider: ollama
+  base_url: http://127.0.0.1:11434/v1
+  api_key: ollama
+
+roles:
+  # Fast triage of literature hits
+  discover:
+    description: Search and prioritize new papers, abstracts, and watch hits
+    model: llama3.1:8b
+
+  # CoT research on 3x RTX 3090 — 32B is the practical sweet spot.
+  # 70B Q4 (~43GB) fits in VRAM but is too slow on Windows/Ollama for batch work.
+  # Further-quantizing 70B (Q3/Q2) hurts reasoning more than using 32B.
+  # deepseek-r1:32b = Distill-Qwen-32B @ Q4_K_M (~20GB) — CoT, fits one 3090.
+  research:
+    description: Parse studies, extract structured numeric claims (chain-of-thought)
+    model: deepseek-r1:32b
+
+presets:
+  smoke_8b:
+    discover: llama3.1:8b
+    research: llama3.1:8b
+  deepseek_research:
+    discover: llama3.1:8b
+    research: deepseek-r1:32b
+  # Higher-precision 32B (less quant loss, ~35GB — uses ~2 of 3 GPUs):
+  deepseek_32b_q8:
+    discover: llama3.1:8b
+    research: deepseek-r1:32b-qwen-distill-q8_0
+  # Only if you accept slow overnight jobs:
+  deepseek_70b:
+    discover: llama3.1:8b
+    research: deepseek-r1:70b
+  dual_32b:
+    discover: deepseek-r1:32b
+    research: deepseek-r1:32b

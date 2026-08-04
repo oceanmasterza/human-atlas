@@ -1,16 +1,16 @@
-# Web reference client (placeholder)
+# Human Atlas web GUI
 
-Future education-first web UI for Human Atlas.
+Open http://127.0.0.1:8000/ after starting the API:
 
-**Not started** — by design. The knowledge engine and read API come first.
+```bat
+cd C:\Dev\HumanAtlas
+python scripts\seed_database.py --force
+cd apps\api
+uvicorn main:app --reload --host 127.0.0.1 --port 8000
+```
 
-When implemented, this client will:
-
-- Call `apps/api` only (no embedded efficacy copy)
-- Show evidence grades and citations on every claim
-- Surface [MEDICAL_DISCLAIMER.md](../../MEDICAL_DISCLAIMER.md)
-- Pin a knowledge package version
-
-Suggested later stack (non-binding): Next.js + TypeScript consuming `/v1/*`.
-
-Regional purchasing and meal builder are separate features that consume the same graph.
+Features:
+- Search entities, claims, meals
+- Browse foods / goals / meals / latest research
+- Add foods, goals, other entities and meals into SQLite
+- Trigger automatic PubMed + OpenAlex literature search

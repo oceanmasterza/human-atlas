@@ -6,10 +6,9 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# Virtual environments
-.venv/
-venv/
-env/
+.venvs/
+.webui_secret_key
+
 
 # IDE / OS
 .idea/
@@ -20,6 +19,18 @@ Thumbs.db
 # Local env
 .env
 .env.*
+!.env.example
+
+data/human_atlas.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/extracted/*.json
+data/discovered/*.json
+data/drafts/*.json
+data/raw_pdfs/*.pdf
+data/raw_pdfs/*.txt
+!data/raw_pdfs/README.md
 
 # Pipeline queue dumps (keep folder via .gitkeep)
 pipelines/queue/*.json

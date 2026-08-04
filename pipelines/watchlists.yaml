@@ -53,3 +53,33 @@ watches:
     label: Cold exposure
     pubmed_query: '("cold water immersion" OR "cold exposure") AND (human OR randomized) AND (review[pt] OR clinical trial[pt])'
     openalex_search: cold water immersion human physiological effects
+
+  - entity_id: magnesium
+    label: Magnesium
+    pubmed_query: 'magnesium supplementation AND (sleep OR migraine OR blood pressure) AND (meta-analysis[pt] OR systematic[sb] OR randomized controlled trial[pt])'
+    openalex_search: magnesium supplementation sleep blood pressure
+
+  - entity_id: aerobic_exercise
+    label: Aerobic exercise / BDNF
+    pubmed_query: '(aerobic exercise OR "physical activity") AND (BDNF OR cognition OR depression) AND (meta-analysis[pt] OR systematic[sb])'
+    openalex_search: aerobic exercise BDNF cognition meta-analysis
+
+  - entity_id: fiber
+    label: Dietary fiber
+    pubmed_query: '("dietary fiber" OR "dietary fibre") AND (cardiovascular OR microbiome OR mortality) AND (meta-analysis[pt] OR guideline[pt] OR systematic[sb])'
+    openalex_search: dietary fiber cardiovascular microbiome
+
+  - entity_id: goal_insulin
+    label: Insulin sensitivity / type 2 diabetes lifestyle
+    pubmed_query: '("type 2 diabetes" OR "insulin sensitivity") AND (diet OR exercise OR lifestyle) AND (meta-analysis[pt] OR systematic[sb] OR guideline[pt])'
+    openalex_search: type 2 diabetes lifestyle diet exercise meta-analysis
+
+  - entity_id: goal_sleep
+    label: Sleep health updates
+    pubmed_query: '(sleep OR insomnia) AND (health OR mortality OR cardiometabolic) AND (2023:3000[dp]) AND (meta-analysis[pt] OR systematic[sb] OR guideline[pt])'
+    openalex_search: sleep health insomnia cardiometabolic systematic review
+
+  - entity_id: ultra_processed_reduction
+    label: Ultra-processed foods
+    pubmed_query: '("ultra-processed" OR ultraprocessed) AND (health OR mortality OR obesity) AND (meta-analysis[pt] OR systematic[sb])'
+    openalex_search: ultra-processed food health meta-analysis

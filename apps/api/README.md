@@ -1,30 +1,26 @@
 # Human Atlas Knowledge API
 
-Read-only FastAPI service over `knowledge/package.json`.
+SQLite-backed API + web GUI.
 
-```bash
-# from repo root
-pip install -r apps/api/requirements.txt
-uvicorn apps.api.main:app --reload --app-dir .
-# or:
-cd apps/api && uvicorn main:app --reload
+```bat
+cd C:\Dev\HumanAtlas
+python scripts\seed_database.py --force
+cd apps\api
+uvicorn main:app --host 127.0.0.1 --port 8000
 ```
 
-## Endpoints
+- GUI: http://127.0.0.1:8000/
+- API docs: http://127.0.0.1:8000/docs
+
+## Key endpoints
 
 | Method | Path | Purpose |
 |--------|------|---------|
-| GET | `/health` | Liveness + knowledge version |
-| GET | `/disclaimer` | Medical disclaimer text |
-| GET | `/v1/meta` | Package counts / versions |
-| GET | `/v1/entities` | List/filter entities |
-| GET | `/v1/entities/{id}` | Entity + related claims |
-| GET | `/v1/claims` | Filter claims (`supports=` for graph questions) |
-| GET | `/v1/claims/{id}` | Claim + sources |
-| GET | `/v1/sources` | All sources |
-| GET | `/v1/graph/{id}` | One-hop neighborhood |
-| GET | `/v1/export` | Full package dump |
-
-Example: what supports BDNF signaling?
-
-`GET /v1/claims?supports=bdnf_signaling`
+| GET | `/` | Search GUI |
+| GET | `/v1/search?q=` | Search entities, meals, claims |
+| GET/POST | `/v1/entities` | List / create foods, goals, etc. |
+| GET/POST | `/v1/meals` | List / create meals |
+| GET | `/v1/literature/recent` | Auto-fetched papers |
+| POST | `/v1/admin/auto-update` | PubMed + OpenAlex recent search |
+| POST | `/v1/admin/seed` | Reload package into DB |
+| GET | `/v1/graph/{id}` | One-hop claim graph |

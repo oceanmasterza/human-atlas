@@ -1,0 +1,10 @@
+Omega-3 Fatty Acids for the Management of Hypertriglyceridemia: A Science Advisory From the American Heart Association (2019).
+
+Background: Hypertriglyceridemia is associated with increased atherosclerotic cardiovascular disease risk. Prescription omega-3 fatty acids at doses of 4 g/day have been shown in randomized trials to reduce triglycerides.
+
+Key points from advisory context:
+- The American Heart Association concluded that prescription omega-3 fatty acids at 4 g/d are an effective and safe option for reducing triglycerides as monotherapy or as an adjunct to other lipid-lowering agents.
+- EPA and DHA (or EPA-only preparations depending on product) are relevant; product choice and medical supervision matter.
+- Patients with very high triglycerides should be managed clinically; bleeding risk and medication interactions require clinician oversight.
+
+This fixture is for pipeline dry-runs only — not a substitute for reading the full advisory (PMID 31422671).
